@@ -1,0 +1,118 @@
+F.写（提示文本）
+导入JSON
+导入请求
+从dotenv导入加载_dotenv
+
+# 加载环境变量
+load_dotenv()
+API_KEY = os.getenv(“接口密钥”)
+DRAMA_TITLE = os.getenv("戏剧标题")
+风格=奥什格滕夫（"风格"风格=奥什格滕夫（
+
+# 创建输出文件夹
+os.makedirs(xist_ok=True)，存在_ok=True）os.makedirs(xist_ok=True)e)，存在_ok=True）os.makedirs(xist_ok=True)kedirs(xist_ok=True)e)，存在_ok=True）os.makedirs(xist_ok=True)
+
+# 大模型请求函数（兼容豆包/通义千问/OpenAI格式）型请求函数（兼容豆包/通义千问/Open一种I格式）求函数（兼容豆包/通义千问/Open一种Ｉ格式）型请求函数（兼（兼容豆包/通义千问/OpenAI格
+请求（提示）：llm_request（提示）:示）：llm_request（提示）:::
+{标题=标题=题=
+}API_KEYPI_KEYPI、KEYPI_键P我_KEYPI_KEYPI_KEYPI_KEYPI_KEYPI_KEYPI、KEYPI_键PI_KEYPI_KEYPI_KEYPI_KEY: f“持有者 ",API_KEY}",
+"内容类型"型"型"容类型"容类型容"""容类型容"内容类型"内容类型"内容类型"内容类型"内内容类型"“应用程序/JSON”""应用程序/JSON“内容类型”""应用程序/JSON"""": ""应用程序/JSON“
+  }}}}
+{数据 =据 =
+,gpt-3.5涡轮增压""gpt-3.5涡轮增压,,
+]}]}提示: 提示,: 提示}],
+: 0.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.70.7
+}}}
+# 通用大模型接口，自行替换对应服务商地址# 通用大模型接口，自行替换对应服务商地址
+resp = requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”，标题热缺热区热请求.post（请求.post（“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况"，标题热缺请求（请求。"https://open.bigm"，标题热缺请求（请求。"https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况odel.cn/api/paas/v4/chat/完成情况“，页眉=页眉s，json=数据）请求（请求）“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况"，标题热缺请求（请求。"https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, hhttps://open.bigmodel.cn/api/paas/v4/chat/完成情况”标题=数据请求uests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况odel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况"，标题请求邮政（"https://open.bigmodel.cn/api/paas/v4/chat/完成情况“数据库中的数https://open.bigmodel.cn/api/paas/v4/chat/完成情况"数据库中的数据库中的数据库中的头，数据库中的数据库中的头""，标题请求邮政（"https://open.bigmodel.cn/api/paas/v4/chat/完成情况“数据库中的数https://open.bigmodel.cn/api/paas/v4/chat/完成情况"数据库中的数据库中的数据库中的头，数据库中的数据库中的头"https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况据库中的数据库中的头，数据库中的数据库中的头“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)requests.post(requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况"标题=数据）请求.发布（请求.发布）("https://open.bigmodel.cn/api/paas/v4/chat/完成情况“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”"标题=数据）请求.发布（请求.发布）("https://open.bigmodel.cn/api/paas/v4/chat/完成情况“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”"标题=数据）请求.发布（请求.发布）("https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)requests.post(requests.post(”https://open.bigmodel.cn/api/paas/v4/chat/完成情况“, headers=headers, json=data)
+返回json（）[（）"选择"孩子们"][0]["消息"]["内容"]
+
+# 固定提示词模板，生成分镜、字幕、画面提示词
+主提示=主提示=ff示=ff示=ff示=f示=f示=ff示=ff示=ff""示=ff示=ff示=ff示=ff见=ff示=ff示=ff示
+}}{，画面风格：{风格}
+输出三部分内容，严格分段：分内容，严格分段：严格分段：
+1. SRT时间轴字幕脚本（标准格式，每段台词带时间戳）
+2. 逐镜头画面提示词，一句台词对应一条生图/生视频提示词应一条生图/生视频提示词
+3. 配音音色建议，区分旁白、男主、女主声线
+要求：古风虐恋氛围感，单集60秒以内，竖屏短视频适配。风虐恋氛围感，单集60秒以内，竖屏短视频适配。单集60秒以内，竖屏短视频适配。
+"""
+
+# 调用人工智能生成内容
+请求（主提示）
+
+# 写入文件保存
+打开（“./输出/漫剧完整文案.txt，编码方式=:
+福.写入（结果）
+
+# 提取SRT字幕单独导出
+srt_prompt = f"从下面文本中只提取标准SRT字幕内容，不要多余文字：{result}”
+srt_text = llm_request(srt_prompt)
+打开（"./输出/字幕.字符串，字符串编码=字符串，字符串编码为字符串:
+f.write（srt_text）
+
+# 提取画面提示词单独导出
+毕业舞会pt_p轻易地取胜t = f"只提取所有画面生成提示词，每行一条：{结果}“
+提示文本 = llm_request（prompt_prompt）
+打开（“./输出/镜头提示词.txt，编码为:
+F.写（提示文本）
+
+打印("素材生成完成，文件保存在输出文件夹")
+导入操作系统
+导入JSON
+导入请求
+来自dotenv import load_dotenv
+
+# 加载环境变量
+load_dotenv()
+API_KEY = os.getenv("API_KEY")
+DRAMA_TITLE = os.getenv("DRAMA_TITLE")
+STYLE = os.getenv("STYLE")
+
+# 创建输出文件夹
+os.makedirs("output", exist_ok=True)
+
+# 大模型请求函数（兼容豆包/通义千问/OpenAI格式）
+def llm_request(prompt):
+    headers = {
+        "Authorization": f"Bearer {API_KEY}",
+        "Content-Type": "application/json"
+    }
+数据 ={
+"模型": “gpt-3.5涡轮增压”,
+"信息": [{"角色": "用户", "内容": 提示}],
+"温度": 0.7
+    }
+    # 通用大模型接口，自行替换对应服务商地址
+resp = requests.post(“https://open.bigmodel.cn/api/paas/v4/chat/完成情况”, headers=headers, json=data)
+返回json（）["选择"][0]["消息"]["内容"]
+
+# 固定提示词模板，生成分镜、字幕、画面提示词
+主提示=f"""
+你是专业短视频漫剧编剧，主题：{戏剧标题}，画面风格：{风格}
+输出三部分内容，严格分段：
+1. SRT时间轴字幕脚本（标准格式，每段台词带时间戳）
+2. 逐镜头画面提示词，一句台词对应一条生图/生视频提示词
+3. 配音音色建议，区分旁白、男主、女主声线
+要求：古风虐恋氛围感，单集60秒以内，竖屏短视频适配。
+"""
+
+# 调用人工智能生成内容
+请求（主提示）
+
+# 写入文件保存
+打开（“./输出/漫剧完整文案.txt，编码方式=:
+福.写入（结果）
+
+# 提取SRT字幕单独导出
+srt_prompt = f"从下面文本中只提取标准SRT字幕内容，不要多余文字：{result}”
+srt_text = llm_request(srt_prompt)
+打开（"./输出/字幕.字符串，字符串编码=字符串，字符串编码为字符串:
+f.write（srt_text）
+
+# 提取画面提示词单独导出
+prompt_prompt = f"只提取所有画面生成提示词，每行一条：{result}”
+提示文本 = llm_request（prompt_prompt）
+打开（“./输出/镜头提示词.txt，编码为:
+F.写（提示文本）
+
+打印("素材生成完成，文件保存在输出文件夹")
